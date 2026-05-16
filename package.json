@@ -1,0 +1,11 @@
+{
+  "name": "dependabot-sca-demo",
+  "version": "1.0.0",
+  "description": "Demo repository for Dependabot and software supply chain security.",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "lodash": "4.17.19",
+    "minimist": "0.0.8"
+  }
+}
